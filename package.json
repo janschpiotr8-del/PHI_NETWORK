@@ -33,7 +33,7 @@
     "blakejs": "^1.2.1",
     "buffer": "^6.0.3",
     "decimal.js": "^10.6.0",
-    "fast-xml-parser": "^5.3.2",
+    "fast-xml-parser": "^5.12.1",
     "fflate": "^0.8.2",
     "framer-motion": "^12.23.25",
     "hash-wasm": "^4.12.0",
